@@ -34,11 +34,6 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Тәуелділіктерді орнату
-        run: |
-          pip install -r requirements.txt
-          pip install pytest
-
       - name: Тесттерді іске қосу
         run: pytest -v --maxfail=1 --disable-warnings
 
